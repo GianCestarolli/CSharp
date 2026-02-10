@@ -1,0 +1,17 @@
+D:\FIAP\Aula1002\bin\Debug\net9.0-windows\Aula1002.exe
+D:\FIAP\Aula1002\bin\Debug\net9.0-windows\Aula1002.deps.json
+D:\FIAP\Aula1002\bin\Debug\net9.0-windows\Aula1002.runtimeconfig.json
+D:\FIAP\Aula1002\bin\Debug\net9.0-windows\Aula1002.dll
+D:\FIAP\Aula1002\bin\Debug\net9.0-windows\Aula1002.pdb
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.Form1.resources
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.csproj.GenerateResource.cache
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.GeneratedMSBuildEditorConfig.editorconfig
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.AssemblyInfoInputs.cache
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.AssemblyInfo.cs
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.csproj.CoreCompileInputs.cache
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.dll
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\refint\Aula1002.dll
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.pdb
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.genruntimeconfig.cache
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\ref\Aula1002.dll
+D:\FIAP\Aula1002\obj\Debug\net9.0-windows\Aula1002.Menu.resources

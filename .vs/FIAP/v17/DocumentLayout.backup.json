@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FIAP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|d:\\fiap\\aula1002\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|solutionrelative:aula1002\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|d:\\fiap\\aula1002\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|solutionrelative:aula1002\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|d:\\fiap\\aula1002\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|solutionrelative:aula1002\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|d:\\fiap\\aula1002\\aula1002.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{504687CC-FF93-461D-8397-EDAF4C099710}|Aula1002\\Aula1002.csproj|solutionrelative:aula1002\\aula1002.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\FIAP\\Aula1002\\Form1.cs",
+              "RelativeDocumentMoniker": "Aula1002\\Form1.cs",
+              "ToolTip": "D:\\FIAP\\Aula1002\\Form1.cs",
+              "RelativeToolTip": "Aula1002\\Form1.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:33:25.006Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "D:\\FIAP\\Aula1002\\Menu.cs",
+              "RelativeDocumentMoniker": "Aula1002\\Menu.cs",
+              "ToolTip": "D:\\FIAP\\Aula1002\\Menu.cs [Design]",
+              "RelativeToolTip": "Aula1002\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:45:24.43Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Aula1002",
+              "DocumentMoniker": "D:\\FIAP\\Aula1002\\Aula1002.csproj",
+              "RelativeDocumentMoniker": "Aula1002\\Aula1002.csproj",
+              "ToolTip": "D:\\FIAP\\Aula1002\\Aula1002.csproj",
+              "RelativeToolTip": "Aula1002\\Aula1002.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T23:43:34.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\FIAP\\Aula1002\\Form1.cs",
+              "RelativeDocumentMoniker": "Aula1002\\Form1.cs",
+              "ToolTip": "D:\\FIAP\\Aula1002\\Form1.cs [Design]",
+              "RelativeToolTip": "Aula1002\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:19:59.897Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
